@@ -1,0 +1,33 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 320' width='640' height='320' font-family='system-ui, -apple-system, Segoe UI, Roboto, sans-serif'>
+<rect width='640' height='320' fill='#ffffff'/>
+<text x='12' y='20' font-size='14' font-weight='700' fill='#0b0b0b'>Wi-Fi round-trip time by distance from the access point</text>
+<text x='12' y='36' font-size='11' fill='#52514e'>milliseconds (round trip)</text>
+<rect x='12' y='46' width='12' height='12' rx='2' fill='#2a78d6'/><text x='30' y='56' font-size='11' fill='#52514e'>near</text>
+<rect x='72.4' y='46' width='12' height='12' rx='2' fill='#eb6834'/><text x='90.4' y='56' font-size='11' fill='#52514e'>far</text>
+<line x1='56' x2='624' y1='280' y2='280' stroke='#e6e5e0'/>
+<text x='50' y='284' font-size='10' text-anchor='end' fill='#52514e'>0.00</text>
+<line x1='56' x2='624' y1='228' y2='228' stroke='#e6e5e0'/>
+<text x='50' y='232' font-size='10' text-anchor='end' fill='#52514e'>20.0</text>
+<line x1='56' x2='624' y1='176' y2='176' stroke='#e6e5e0'/>
+<text x='50' y='180' font-size='10' text-anchor='end' fill='#52514e'>40.0</text>
+<line x1='56' x2='624' y1='124' y2='124' stroke='#e6e5e0'/>
+<text x='50' y='128' font-size='10' text-anchor='end' fill='#52514e'>60.0</text>
+<line x1='56' x2='624' y1='72' y2='72' stroke='#e6e5e0'/>
+<text x='50' y='76' font-size='10' text-anchor='end' fill='#52514e'>80.0</text>
+<rect x='102.66666666666667' y='218.25' width='46' height='61.75' rx='2' fill='#2a78d6'><title>avg · near: 23.8</title></rect>
+<text x='125.66666666666667' y='214.25' font-size='10' text-anchor='middle' fill='#0b0b0b'>23.8</text>
+<rect x='150.66666666666669' y='217.496' width='46' height='62.50399999999999' rx='2' fill='#eb6834'><title>avg · far: 24.0</title></rect>
+<text x='173.66666666666669' y='213.496' font-size='10' text-anchor='middle' fill='#0b0b0b'>24.0</text>
+<text x='150.66666666666669' y='296' font-size='11' text-anchor='middle' fill='#52514e'>avg</text>
+<rect x='292' y='241' width='46' height='39' rx='2' fill='#2a78d6'><title>p50 · near: 15.0</title></rect>
+<text x='315' y='237' font-size='10' text-anchor='middle' fill='#0b0b0b'>15.0</text>
+<rect x='340' y='238.4' width='46' height='41.599999999999994' rx='2' fill='#eb6834'><title>p50 · far: 16.0</title></rect>
+<text x='363' y='234.4' font-size='10' text-anchor='middle' fill='#0b0b0b'>16.0</text>
+<text x='340' y='296' font-size='11' text-anchor='middle' fill='#52514e'>p50</text>
+<rect x='481.33333333333337' y='124' width='46' height='156' rx='2' fill='#2a78d6'><title>p95 · near: 60.0</title></rect>
+<text x='504.33333333333337' y='120' font-size='10' text-anchor='middle' fill='#0b0b0b'>60.0</text>
+<rect x='529.3333333333334' y='111' width='46' height='169' rx='2' fill='#eb6834'><title>p95 · far: 65.0</title></rect>
+<text x='552.3333333333334' y='107' font-size='10' text-anchor='middle' fill='#0b0b0b'>65.0</text>
+<text x='529.3333333333334' y='296' font-size='11' text-anchor='middle' fill='#52514e'>p95</text>
+<line x1='56' x2='624' y1='280' y2='280' stroke='#52514e'/>
+</svg>
