@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Server Dashboard</title>
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="dashboard.css" />
+    <script type="module" src="dashboard.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <div>
+        <h1>CSEN503 Chat — live server metrics</h1>
+        <p class="sub" id="info">connecting…</p>
+      </div>
+      <span id="live" class="live" data-state="connecting">● connecting</span>
+    </header>
+
+    <main>
+      <section class="tiles" id="tiles" aria-label="Key metrics"></section>
+
+      <section class="grid2">
+        <article class="card">
+          <h2>Frames per second</h2>
+          <div class="legend" id="legend-frames"></div>
+          <div class="chart" id="chart-frames"></div>
+        </article>
+        <article class="card">
+          <h2>Bytes per second</h2>
+          <div class="legend" id="legend-bytes"></div>
+          <div class="chart" id="chart-bytes"></div>
+        </article>
+      </section>
+
+      <section class="grid3">
+        <article class="card">
+          <h2>Connections by protocol</h2>
+          <div id="protocols" class="bars"></div>
+        </article>
+        <article class="card">
+          <h2>Latency (ms)</h2>
+          <table class="tbl num" id="latency"></table>
+          <p class="note">
+            Processing = SEND received → stored → ACK written. End-to-end = sender → recipient
+            (offset-corrected, reported by recipients). RTT = server heartbeat round trip.
+          </p>
+        </article>
+        <article class="card">
+          <h2>Reliability & errors</h2>
+          <table class="tbl num" id="counters"></table>
+        </article>
+      </section>
+
+      <article class="card">
+        <h2>Connected clients</h2>
+        <div class="scroll"><table class="tbl" id="clients"></table></div>
+      </article>
+
+      <article class="card">
+        <h2>
+          Stored messages (raw database rows) <button id="refresh-db" class="btn">Refresh</button>
+        </h2>
+        <p class="note">
+          Exactly what SQLite holds. Encrypted chats have <code>body = NULL</code> and only
+          ciphertext + nonce — the server cannot read them.
+        </p>
+        <div class="scroll"><table class="tbl mono" id="dbrows"></table></div>
+      </article>
+
+      <article class="card">
+        <h2>Network diagnostics uploads (near / far)</h2>
+        <div class="scroll"><table class="tbl num" id="diag"></table></div>
+      </article>
+    </main>
+    <div id="tooltip" class="tooltip" hidden></div>
+  </body>
+</html>
