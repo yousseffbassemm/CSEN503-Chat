@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+
+# runtime data (SQLite database, WAL/SHM files)
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+
+# secrets / local config
+.env
+.env.*
+certs/
+*.pem
+*.key
+
+# editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# local tool settings
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+
+# logs
+*.log
+npm-debug.log*

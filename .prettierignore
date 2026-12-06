@@ -1,0 +1,9 @@
+node_modules/
+client/vendor/
+docs/results/
+docs/figures/
+docs/REPORT.pdf
+docs/report.html
+data/
+package-lock.json
+*.md

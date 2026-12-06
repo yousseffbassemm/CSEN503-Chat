@@ -1,0 +1,6 @@
+# Keep LF line endings in the repository AND in every working tree (including Windows clones
+# with core.autocrlf=true), so `npm run lint` (Prettier) gives the same result on every laptop.
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.zip binary
