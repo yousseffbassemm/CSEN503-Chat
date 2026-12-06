@@ -123,7 +123,7 @@ scripts/           build-report.js (PDF + page check), gen-protocol-docs.js
 | Mahmoud Seyam | `@mahmoud-seyam` | Networking / server core (transport, sessions, router, discovery) |
 | Hazem Sherif | `@haz665` | Protocols (schema, JSON-WS, LMP, TLV, CRC, framer, CLI) |
 | Youssef Bassem | `@yousseffbassemm` | Client UI + reliability/sync (web app, outbox, sync, message store) |
-| Karim Salah | `@karimelyazi` | Features (DB, auth, groups, encryption) + metrics, dashboard, benchmarks |
+| Karim Salah | `@karimsalahguc` | Features (DB, auth, groups, encryption) + metrics, dashboard, benchmarks |
 
 Per-member reading lists: [`docs/TEAM.md`](docs/TEAM.md).
 
