@@ -1,0 +1,46 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 320' width='640' height='320' font-family='system-ui, -apple-system, Segoe UI, Roboto, sans-serif'>
+<rect width='640' height='320' fill='#ffffff'/>
+<text x='12' y='20' font-size='14' font-weight='700' fill='#0b0b0b'>SEND frame size: plaintext vs encrypted</text>
+<text x='12' y='36' font-size='11' fill='#52514e'>bytes on the wire</text>
+<rect x='12' y='46' width='12' height='12' rx='2' fill='#2a78d6'/><text x='30' y='56' font-size='11' fill='#52514e'>JSON plain</text>
+<rect x='112' y='46' width='12' height='12' rx='2' fill='#eb6834'/><text x='130' y='56' font-size='11' fill='#52514e'>JSON encrypted</text>
+<rect x='238.39999999999998' y='46' width='12' height='12' rx='2' fill='#1baf7a'/><text x='256.4' y='56' font-size='11' fill='#52514e'>LMP plain</text>
+<rect x='331.79999999999995' y='46' width='12' height='12' rx='2' fill='#eda100'/><text x='349.79999999999995' y='56' font-size='11' fill='#52514e'>LMP encrypted</text>
+<line x1='56' x2='624' y1='280' y2='280' stroke='#e6e5e0'/>
+<text x='50' y='284' font-size='10' text-anchor='end' fill='#52514e'>0.00</text>
+<line x1='56' x2='624' y1='228' y2='228' stroke='#e6e5e0'/>
+<text x='50' y='232' font-size='10' text-anchor='end' fill='#52514e'>1,500</text>
+<line x1='56' x2='624' y1='176' y2='176' stroke='#e6e5e0'/>
+<text x='50' y='180' font-size='10' text-anchor='end' fill='#52514e'>3,000</text>
+<line x1='56' x2='624' y1='124' y2='124' stroke='#e6e5e0'/>
+<text x='50' y='128' font-size='10' text-anchor='end' fill='#52514e'>4,500</text>
+<line x1='56' x2='624' y1='72' y2='72' stroke='#e6e5e0'/>
+<text x='50' y='76' font-size='10' text-anchor='end' fill='#52514e'>6,000</text>
+<rect x='67.904' y='273.6906666666667' width='20.447999999999997' height='6.3093333333333135' rx='2' fill='#2a78d6'><title>16 B · JSON plain: 182</title></rect>
+<rect x='90.35199999999999' y='271.02133333333336' width='20.447999999999997' height='8.97866666666664' rx='2' fill='#eb6834'><title>16 B · JSON encrypted: 259</title></rect>
+<rect x='112.79999999999998' y='276.60266666666666' width='20.447999999999997' height='3.3973333333333358' rx='2' fill='#1baf7a'><title>16 B · LMP plain: 98.0</title></rect>
+<rect x='135.248' y='275.14666666666665' width='20.447999999999997' height='4.853333333333353' rx='2' fill='#eda100'><title>16 B · LMP encrypted: 140</title></rect>
+<text x='112.8' y='296' font-size='11' text-anchor='middle' fill='#52514e'>16 B</text>
+<rect x='181.504' y='272.02666666666664' width='20.447999999999997' height='7.973333333333358' rx='2' fill='#2a78d6'><title>64 B · JSON plain: 230</title></rect>
+<rect x='203.952' y='268.80266666666665' width='20.447999999999997' height='11.197333333333347' rx='2' fill='#eb6834'><title>64 B · JSON encrypted: 323</title></rect>
+<rect x='226.39999999999998' y='274.9386666666667' width='20.447999999999997' height='5.061333333333323' rx='2' fill='#1baf7a'><title>64 B · LMP plain: 146</title></rect>
+<rect x='248.84799999999998' y='273.48266666666666' width='20.447999999999997' height='6.51733333333334' rx='2' fill='#eda100'><title>64 B · LMP encrypted: 188</title></rect>
+<text x='226.39999999999998' y='296' font-size='11' text-anchor='middle' fill='#52514e'>64 B</text>
+<rect x='295.104' y='265.3706666666667' width='20.447999999999997' height='14.629333333333307' rx='2' fill='#2a78d6'><title>256 B · JSON plain: 422</title></rect>
+<rect x='317.55199999999996' y='259.928' width='20.447999999999997' height='20.072000000000003' rx='2' fill='#eb6834'><title>256 B · JSON encrypted: 579</title></rect>
+<rect x='340' y='268.248' width='20.447999999999997' height='11.75200000000001' rx='2' fill='#1baf7a'><title>256 B · LMP plain: 339</title></rect>
+<rect x='362.448' y='266.792' width='20.447999999999997' height='13.208000000000027' rx='2' fill='#eda100'><title>256 B · LMP encrypted: 381</title></rect>
+<text x='340' y='296' font-size='11' text-anchor='middle' fill='#52514e'>256 B</text>
+<rect x='408.70399999999995' y='238.74666666666667' width='20.447999999999997' height='41.25333333333333' rx='2' fill='#2a78d6'><title>1024 B · JSON plain: 1,190</title></rect>
+<rect x='431.15199999999993' y='224.42933333333332' width='20.447999999999997' height='55.57066666666668' rx='2' fill='#eb6834'><title>1024 B · JSON encrypted: 1,603</title></rect>
+<rect x='453.59999999999997' y='241.624' width='20.447999999999997' height='38.376000000000005' rx='2' fill='#1baf7a'><title>1024 B · LMP plain: 1,107</title></rect>
+<rect x='476.04799999999994' y='240.168' width='20.447999999999997' height='39.831999999999994' rx='2' fill='#eda100'><title>1024 B · LMP encrypted: 1,149</title></rect>
+<text x='453.59999999999997' y='296' font-size='11' text-anchor='middle' fill='#52514e'>1024 B</text>
+<rect x='522.304' y='132.25066666666666' width='20.447999999999997' height='147.74933333333334' rx='2' fill='#2a78d6'><title>4096 B · JSON plain: 4,262</title></rect>
+<rect x='544.752' y='82.43466666666666' width='20.447999999999997' height='197.56533333333334' rx='2' fill='#eb6834'><title>4096 B · JSON encrypted: 5,699</title></rect>
+<rect x='567.1999999999999' y='135.128' width='20.447999999999997' height='144.872' rx='2' fill='#1baf7a'><title>4096 B · LMP plain: 4,179</title></rect>
+<rect x='589.6479999999999' y='133.672' width='20.447999999999997' height='146.328' rx='2' fill='#eda100'><title>4096 B · LMP encrypted: 4,221</title></rect>
+<text x='567.1999999999999' y='296' font-size='11' text-anchor='middle' fill='#52514e'>4096 B</text>
+<text x='340' y='314' font-size='11' text-anchor='middle' fill='#52514e'>message body size</text>
+<line x1='56' x2='624' y1='280' y2='280' stroke='#52514e'/>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 320' width='640' height='320' font-family='system-ui, -apple-system, Segoe UI, Roboto, sans-serif'>
+<rect width='640' height='320' fill='#ffffff'/>
+<text x='12' y='20' font-size='14' font-weight='700' fill='#0b0b0b'>End-to-end latency, 64-byte messages, plaintext vs encrypted</text>
+<text x='12' y='36' font-size='11' fill='#52514e'>milliseconds</text>
+<rect x='12' y='46' width='12' height='12' rx='2' fill='#2a78d6'/><text x='30' y='56' font-size='11' fill='#52514e'>JSON-WS plain</text>
+<rect x='131.8' y='46' width='12' height='12' rx='2' fill='#eb6834'/><text x='149.8' y='56' font-size='11' fill='#52514e'>JSON-WS encrypted</text>
+<rect x='278' y='46' width='12' height='12' rx='2' fill='#1baf7a'/><text x='296' y='56' font-size='11' fill='#52514e'>LMP plain</text>
+<rect x='371.4' y='46' width='12' height='12' rx='2' fill='#eda100'/><text x='389.4' y='56' font-size='11' fill='#52514e'>LMP encrypted</text>
+<line x1='56' x2='624' y1='280' y2='280' stroke='#e6e5e0'/>
+<text x='50' y='284' font-size='10' text-anchor='end' fill='#52514e'>0.00</text>
+<line x1='56' x2='624' y1='228' y2='228' stroke='#e6e5e0'/>
+<text x='50' y='232' font-size='10' text-anchor='end' fill='#52514e'>0.20</text>
+<line x1='56' x2='624' y1='176' y2='176' stroke='#e6e5e0'/>
+<text x='50' y='180' font-size='10' text-anchor='end' fill='#52514e'>0.40</text>
+<line x1='56' x2='624' y1='123.99999999999997' y2='123.99999999999997' stroke='#e6e5e0'/>
+<text x='50' y='127.99999999999997' font-size='10' text-anchor='end' fill='#52514e'>0.60</text>
+<line x1='56' x2='624' y1='72' y2='72' stroke='#e6e5e0'/>
+<text x='50' y='76' font-size='10' text-anchor='end' fill='#52514e'>0.80</text>
+<rect x='71.88' y='225.92000000000002' width='25.56' height='54.079999999999984' rx='2' fill='#2a78d6'><title>avg · JSON-WS plain: 0.21</title></rect>
+<text x='84.66' y='221.92000000000002' font-size='10' text-anchor='middle' fill='#0b0b0b'>0.21</text>
+<rect x='99.44' y='229.3' width='25.56' height='50.69999999999999' rx='2' fill='#eb6834'><title>avg · JSON-WS encrypted: 0.20</title></rect>
+<text x='112.22' y='225.3' font-size='10' text-anchor='middle' fill='#0b0b0b'>0.20</text>
+<rect x='127' y='235.54' width='25.56' height='44.46000000000001' rx='2' fill='#1baf7a'><title>avg · LMP plain: 0.17</title></rect>
+<text x='139.78' y='231.54' font-size='10' text-anchor='middle' fill='#0b0b0b'>0.17</text>
+<rect x='154.56' y='231.12' width='25.56' height='48.879999999999995' rx='2' fill='#eda100'><title>avg · LMP encrypted: 0.19</title></rect>
+<text x='167.34' y='227.12' font-size='10' text-anchor='middle' fill='#0b0b0b'>0.19</text>
+<text x='127' y='296' font-size='11' text-anchor='middle' fill='#52514e'>avg</text>
+<rect x='213.88' y='232.94' width='25.56' height='47.06' rx='2' fill='#2a78d6'><title>p50 · JSON-WS plain: 0.18</title></rect>
+<text x='226.66' y='228.94' font-size='10' text-anchor='middle' fill='#0b0b0b'>0.18</text>
+<rect x='241.44' y='236.06' width='25.56' height='43.94' rx='2' fill='#eb6834'><title>p50 · JSON-WS encrypted: 0.17</title></rect>
+<text x='254.22' y='232.06' font-size='10' text-anchor='middle' fill='#0b0b0b'>0.17</text>
+<rect x='269' y='241.52' width='25.56' height='38.47999999999999' rx='2' fill='#1baf7a'><title>p50 · LMP plain: 0.15</title></rect>
+<text x='281.78' y='237.52' font-size='10' text-anchor='middle' fill='#0b0b0b'>0.15</text>
+<rect x='296.56' y='238.4' width='25.56' height='41.599999999999994' rx='2' fill='#eda100'><title>p50 · LMP encrypted: 0.16</title></rect>
+<text x='309.34' y='234.4' font-size='10' text-anchor='middle' fill='#0b0b0b'>0.16</text>
+<text x='269' y='296' font-size='11' text-anchor='middle' fill='#52514e'>p50</text>
+<rect x='355.88' y='194.72' width='25.56' height='85.28' rx='2' fill='#2a78d6'><title>p95 · JSON-WS plain: 0.33</title></rect>
+<text x='368.65999999999997' y='190.72' font-size='10' text-anchor='middle' fill='#0b0b0b'>0.33</text>
+<rect x='383.44' y='205.12' width='25.56' height='74.88' rx='2' fill='#eb6834'><title>p95 · JSON-WS encrypted: 0.29</title></rect>
+<text x='396.21999999999997' y='201.12' font-size='10' text-anchor='middle' fill='#0b0b0b'>0.29</text>
+<rect x='411' y='212.39999999999998' width='25.56' height='67.60000000000002' rx='2' fill='#1baf7a'><title>p95 · LMP plain: 0.26</title></rect>
+<text x='423.78' y='208.39999999999998' font-size='10' text-anchor='middle' fill='#0b0b0b'>0.26</text>
+<rect x='438.56' y='205.38' width='25.56' height='74.62' rx='2' fill='#eda100'><title>p95 · LMP encrypted: 0.29</title></rect>
+<text x='451.34' y='201.38' font-size='10' text-anchor='middle' fill='#0b0b0b'>0.29</text>
+<text x='411' y='296' font-size='11' text-anchor='middle' fill='#52514e'>p95</text>
+<rect x='497.88' y='152.60000000000002' width='25.56' height='127.39999999999998' rx='2' fill='#2a78d6'><title>p99 · JSON-WS plain: 0.49</title></rect>
+<text x='510.65999999999997' y='148.60000000000002' font-size='10' text-anchor='middle' fill='#0b0b0b'>0.49</text>
+<rect x='525.4399999999999' y='105.01999999999998' width='25.56' height='174.98000000000002' rx='2' fill='#eb6834'><title>p99 · JSON-WS encrypted: 0.67</title></rect>
+<text x='538.2199999999999' y='101.01999999999998' font-size='10' text-anchor='middle' fill='#0b0b0b'>0.67</text>
+<rect x='553' y='126.86000000000001' width='25.56' height='153.14' rx='2' fill='#1baf7a'><title>p99 · LMP plain: 0.59</title></rect>
+<text x='565.78' y='122.86000000000001' font-size='10' text-anchor='middle' fill='#0b0b0b'>0.59</text>
+<rect x='580.56' y='136.74' width='25.56' height='143.26' rx='2' fill='#eda100'><title>p99 · LMP encrypted: 0.55</title></rect>
+<text x='593.3399999999999' y='132.74' font-size='10' text-anchor='middle' fill='#0b0b0b'>0.55</text>
+<text x='553' y='296' font-size='11' text-anchor='middle' fill='#52514e'>p99</text>
+<line x1='56' x2='624' y1='280' y2='280' stroke='#52514e'/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 320' width='640' height='320' font-family='system-ui, -apple-system, Segoe UI, Roboto, sans-serif'>
+<rect width='640' height='320' fill='#ffffff'/>
+<text x='12' y='20' font-size='14' font-weight='700' fill='#0b0b0b'>Server CPU usage vs number of connected clients</text>
+<text x='12' y='36' font-size='11' fill='#52514e'>% of one core</text>
+
+<line x1='56' x2='570' y1='280' y2='280' stroke='#e6e5e0'/>
+<text x='50' y='284' font-size='10' text-anchor='end' fill='#52514e'>0.00</text>
+<line x1='56' x2='570' y1='222.5' y2='222.5' stroke='#e6e5e0'/>
+<text x='50' y='226.5' font-size='10' text-anchor='end' fill='#52514e'>3.75</text>
+<line x1='56' x2='570' y1='165' y2='165' stroke='#e6e5e0'/>
+<text x='50' y='169' font-size='10' text-anchor='end' fill='#52514e'>7.50</text>
+<line x1='56' x2='570' y1='107.5' y2='107.5' stroke='#e6e5e0'/>
+<text x='50' y='111.5' font-size='10' text-anchor='end' fill='#52514e'>11.3</text>
+<line x1='56' x2='570' y1='50' y2='50' stroke='#e6e5e0'/>
+<text x='50' y='54' font-size='10' text-anchor='end' fill='#52514e'>15.0</text>
+<text x='56' y='296' font-size='11' text-anchor='middle' fill='#52514e'>2</text>
+<text x='158.8' y='296' font-size='11' text-anchor='middle' fill='#52514e'>5</text>
+<text x='261.6' y='296' font-size='11' text-anchor='middle' fill='#52514e'>10</text>
+<text x='364.4' y='296' font-size='11' text-anchor='middle' fill='#52514e'>25</text>
+<text x='467.20000000000005' y='296' font-size='11' text-anchor='middle' fill='#52514e'>50</text>
+<text x='570' y='296' font-size='11' text-anchor='middle' fill='#52514e'>100</text>
+<text x='313' y='314' font-size='11' text-anchor='middle' fill='#52514e'>connected clients</text>
+<polyline fill='none' stroke='#2a78d6' stroke-width='2' stroke-linejoin='round' points='56,266.2 158.8,253.93333333333334 261.6,229.4 364.4,194.13333333333333 467.20000000000005,146.60000000000002 570,79.13333333333335'/>
+<circle cx='56' cy='266.2' r='3.5' fill='#2a78d6' stroke='#ffffff' stroke-width='1.5'><title>2 · CPU %: 0.90</title></circle>
+<circle cx='158.8' cy='253.93333333333334' r='3.5' fill='#2a78d6' stroke='#ffffff' stroke-width='1.5'><title>5 · CPU %: 1.70</title></circle>
+<circle cx='261.6' cy='229.4' r='3.5' fill='#2a78d6' stroke='#ffffff' stroke-width='1.5'><title>10 · CPU %: 3.30</title></circle>
+<circle cx='364.4' cy='194.13333333333333' r='3.5' fill='#2a78d6' stroke='#ffffff' stroke-width='1.5'><title>25 · CPU %: 5.60</title></circle>
+<circle cx='467.20000000000005' cy='146.60000000000002' r='3.5' fill='#2a78d6' stroke='#ffffff' stroke-width='1.5'><title>50 · CPU %: 8.70</title></circle>
+<circle cx='570' cy='79.13333333333335' r='3.5' fill='#2a78d6' stroke='#ffffff' stroke-width='1.5'><title>100 · CPU %: 13.1</title></circle>
+<text x='578' y='83.13333333333335' font-size='10' fill='#0b0b0b'>13.1</text>
+<line x1='56' x2='570' y1='280' y2='280' stroke='#52514e'/>
+</svg>

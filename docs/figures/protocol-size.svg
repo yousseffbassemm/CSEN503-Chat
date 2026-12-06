@@ -1,0 +1,44 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 320' width='640' height='320' font-family='system-ui, -apple-system, Segoe UI, Roboto, sans-serif'>
+<rect width='640' height='320' fill='#ffffff'/>
+<text x='12' y='20' font-size='14' font-weight='700' fill='#0b0b0b'>Encoded DELIVER frame size by body size</text>
+<text x='12' y='36' font-size='11' fill='#52514e'>bytes on the wire (incl. all protocol overhead)</text>
+<rect x='12' y='46' width='12' height='12' rx='2' fill='#2a78d6'/><text x='30' y='56' font-size='11' fill='#52514e'>JSON-WS</text>
+<rect x='92.19999999999999' y='46' width='12' height='12' rx='2' fill='#eb6834'/><text x='110.19999999999999' y='56' font-size='11' fill='#52514e'>LMP</text>
+<line x1='56' x2='624' y1='280' y2='280' stroke='#e6e5e0'/>
+<text x='50' y='284' font-size='10' text-anchor='end' fill='#52514e'>0.00</text>
+<line x1='56' x2='624' y1='228' y2='228' stroke='#e6e5e0'/>
+<text x='50' y='232' font-size='10' text-anchor='end' fill='#52514e'>1,250</text>
+<line x1='56' x2='624' y1='176' y2='176' stroke='#e6e5e0'/>
+<text x='50' y='180' font-size='10' text-anchor='end' fill='#52514e'>2,500</text>
+<line x1='56' x2='624' y1='124' y2='124' stroke='#e6e5e0'/>
+<text x='50' y='128' font-size='10' text-anchor='end' fill='#52514e'>3,750</text>
+<line x1='56' x2='624' y1='72' y2='72' stroke='#e6e5e0'/>
+<text x='50' y='76' font-size='10' text-anchor='end' fill='#52514e'>5,000</text>
+<rect x='69.904' y='268.0608' width='40.895999999999994' height='11.939200000000028' rx='2' fill='#2a78d6'><title>16 B · JSON-WS: 287</title></rect>
+<text x='90.35199999999999' y='264.0608' font-size='10' text-anchor='middle' fill='#0b0b0b'>287</text>
+<rect x='112.79999999999998' y='274.2592' width='40.895999999999994' height='5.740799999999979' rx='2' fill='#eb6834'><title>16 B · LMP: 138</title></rect>
+<text x='133.248' y='270.2592' font-size='10' text-anchor='middle' fill='#0b0b0b'>138</text>
+<text x='112.8' y='296' font-size='11' text-anchor='middle' fill='#52514e'>16 B</text>
+<rect x='183.504' y='266.064' width='40.895999999999994' height='13.935999999999979' rx='2' fill='#2a78d6'><title>64 B · JSON-WS: 335</title></rect>
+<text x='203.952' y='262.064' font-size='10' text-anchor='middle' fill='#0b0b0b'>335</text>
+<rect x='226.39999999999998' y='272.2208' width='40.895999999999994' height='7.779200000000003' rx='2' fill='#eb6834'><title>64 B · LMP: 187</title></rect>
+<text x='246.84799999999998' y='268.2208' font-size='10' text-anchor='middle' fill='#0b0b0b'>187</text>
+<text x='226.39999999999998' y='296' font-size='11' text-anchor='middle' fill='#52514e'>64 B</text>
+<rect x='297.104' y='258.0768' width='40.895999999999994' height='21.92320000000001' rx='2' fill='#2a78d6'><title>256 B · JSON-WS: 527</title></rect>
+<text x='317.55199999999996' y='254.0768' font-size='10' text-anchor='middle' fill='#0b0b0b'>527</text>
+<rect x='340' y='264.192' width='40.895999999999994' height='15.807999999999993' rx='2' fill='#eb6834'><title>256 B · LMP: 380</title></rect>
+<text x='360.448' y='260.192' font-size='10' text-anchor='middle' fill='#0b0b0b'>380</text>
+<text x='340' y='296' font-size='11' text-anchor='middle' fill='#52514e'>256 B</text>
+<rect x='410.70399999999995' y='226.128' width='40.895999999999994' height='53.872000000000014' rx='2' fill='#2a78d6'><title>1024 B · JSON-WS: 1,295</title></rect>
+<text x='431.15199999999993' y='222.128' font-size='10' text-anchor='middle' fill='#0b0b0b'>1,295</text>
+<rect x='453.59999999999997' y='232.2432' width='40.895999999999994' height='47.7568' rx='2' fill='#eb6834'><title>1024 B · LMP: 1,148</title></rect>
+<text x='474.04799999999994' y='228.2432' font-size='10' text-anchor='middle' fill='#0b0b0b'>1,148</text>
+<text x='453.59999999999997' y='296' font-size='11' text-anchor='middle' fill='#52514e'>1024 B</text>
+<rect x='524.304' y='98.33280000000002' width='40.895999999999994' height='181.66719999999998' rx='2' fill='#2a78d6'><title>4096 B · JSON-WS: 4,367</title></rect>
+<text x='544.752' y='94.33280000000002' font-size='10' text-anchor='middle' fill='#0b0b0b'>4,367</text>
+<rect x='567.1999999999999' y='104.44800000000001' width='40.895999999999994' height='175.552' rx='2' fill='#eb6834'><title>4096 B · LMP: 4,220</title></rect>
+<text x='587.6479999999999' y='100.44800000000001' font-size='10' text-anchor='middle' fill='#0b0b0b'>4,220</text>
+<text x='567.1999999999999' y='296' font-size='11' text-anchor='middle' fill='#52514e'>4096 B</text>
+<text x='340' y='314' font-size='11' text-anchor='middle' fill='#52514e'>message body size</text>
+<line x1='56' x2='624' y1='280' y2='280' stroke='#52514e'/>
+</svg>
