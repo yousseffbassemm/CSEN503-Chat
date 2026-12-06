@@ -1,0 +1,6 @@
+bodyBytes,encryptUs,decryptUs,jsonPlainBytes,jsonEncryptedBytes,lmpPlainBytes,lmpEncryptedBytes,jsonOverheadPct,lmpOverheadPct
+16,2.81,1.83,182,259,98,140,42.3,42.9
+64,3.16,2.65,230,323,146,188,40.4,28.8
+256,4.78,4.44,422,579,339,381,37.2,12.4
+1024,11.32,12.39,1190,1603,1107,1149,34.7,3.8
+4096,41.96,54.66,4262,5699,4179,4221,33.7,1

@@ -1,0 +1,476 @@
+{
+  "environment": {
+    "date": "2026-11-26T00:55:03.806Z",
+    "node": "v26.9.0",
+    "os": "Darwin 27.2.0 (arm64)",
+    "cpu": "Apple M1 Max",
+    "cores": 10,
+    "memGB": 32
+  },
+  "minutes": 10,
+  "wallSec": 602,
+  "ok": true,
+  "pairs": {
+    "clients": 30,
+    "topology": "pairs",
+    "protocolMix": [
+      "json",
+      "lmp",
+      "lmp-tcp"
+    ],
+    "ratePerClient": 1,
+    "durationSec": 601,
+    "sent": 17953,
+    "acked": 17953,
+    "unacked": 0,
+    "expectedDeliveries": 17953,
+    "missing": 0,
+    "extra": 0,
+    "duplicateFramesIgnored": 0,
+    "retransmits": 418,
+    "kills": 200,
+    "reconnects": 200,
+    "throughputMsgsPerSec": 29.9,
+    "e2eLatencyMs": {
+      "n": 17538,
+      "avg": 28.136,
+      "min": 0.198,
+      "p50": 1.267,
+      "p95": 4.937,
+      "p99": 1183.598,
+      "max": 2850.748
+    },
+    "ackLatencyMs": {
+      "n": 17953,
+      "avg": 27.336,
+      "min": 0.181,
+      "p50": 1.087,
+      "p95": 4.549,
+      "p99": 1178.33,
+      "max": 2850.606
+    },
+    "ok": true
+  },
+  "group": {
+    "clients": 6,
+    "topology": "group",
+    "protocolMix": [
+      "json",
+      "lmp",
+      "lmp-tcp"
+    ],
+    "ratePerClient": 0.5,
+    "durationSec": 602,
+    "sent": 1794,
+    "acked": 1794,
+    "unacked": 0,
+    "expectedDeliveries": 8970,
+    "missing": 0,
+    "extra": 0,
+    "duplicateFramesIgnored": 0,
+    "retransmits": 103,
+    "kills": 85,
+    "reconnects": 85,
+    "throughputMsgsPerSec": 3,
+    "e2eLatencyMs": {
+      "n": 8484,
+      "avg": 77.364,
+      "min": 0.248,
+      "p50": 1.351,
+      "p95": 385.406,
+      "p99": 2157.138,
+      "max": 2861.977
+    },
+    "ackLatencyMs": {
+      "n": 1794,
+      "avg": 72.914,
+      "min": 0.228,
+      "p50": 0.973,
+      "p95": 293.133,
+      "p99": 2150.214,
+      "max": 2861.808
+    },
+    "ok": true
+  },
+  "server": {
+    "internalErrors": 0,
+    "duplicatesRejected": 1,
+    "retransmitsReceived": 521,
+    "syncMessagesReplayed": 901,
+    "reconnects": 285,
+    "socketErrors": 253,
+    "processing": {
+      "count": 19748,
+      "avg": 0.57,
+      "p50": 0.419,
+      "p95": 1.349,
+      "p99": 3.177,
+      "max": 10.213
+    },
+    "rssStartMB": 84.516,
+    "rssEndMB": 87.063,
+    "rssMaxMB": 87.063
+  },
+  "memory": [
+    {
+      "t": 10,
+      "rssMB": 84.516,
+      "heapMB": 19.163,
+      "conns": 35
+    },
+    {
+      "t": 20,
+      "rssMB": 84.859,
+      "heapMB": 18.864,
+      "conns": 35
+    },
+    {
+      "t": 30,
+      "rssMB": 86.313,
+      "heapMB": 14.341,
+      "conns": 34
+    },
+    {
+      "t": 40,
+      "rssMB": 75.047,
+      "heapMB": 14.994,
+      "conns": 35
+    },
+    {
+      "t": 50,
+      "rssMB": 75.438,
+      "heapMB": 14.958,
+      "conns": 35
+    },
+    {
+      "t": 60,
+      "rssMB": 75.563,
+      "heapMB": 15.143,
+      "conns": 36
+    },
+    {
+      "t": 70,
+      "rssMB": 75.813,
+      "heapMB": 15.71,
+      "conns": 35
+    },
+    {
+      "t": 80,
+      "rssMB": 76.109,
+      "heapMB": 15.786,
+      "conns": 35
+    },
+    {
+      "t": 90,
+      "rssMB": 75.828,
+      "heapMB": 15.915,
+      "conns": 36
+    },
+    {
+      "t": 100,
+      "rssMB": 76.813,
+      "heapMB": 15.813,
+      "conns": 34
+    },
+    {
+      "t": 110,
+      "rssMB": 77.844,
+      "heapMB": 15.45,
+      "conns": 36
+    },
+    {
+      "t": 120,
+      "rssMB": 76.719,
+      "heapMB": 15.56,
+      "conns": 35
+    },
+    {
+      "t": 130,
+      "rssMB": 78.453,
+      "heapMB": 15.732,
+      "conns": 35
+    },
+    {
+      "t": 140,
+      "rssMB": 77.641,
+      "heapMB": 15.796,
+      "conns": 36
+    },
+    {
+      "t": 150,
+      "rssMB": 77.844,
+      "heapMB": 16.44,
+      "conns": 34
+    },
+    {
+      "t": 160,
+      "rssMB": 79.406,
+      "heapMB": 16.53,
+      "conns": 35
+    },
+    {
+      "t": 170,
+      "rssMB": 78.25,
+      "heapMB": 16.366,
+      "conns": 35
+    },
+    {
+      "t": 180,
+      "rssMB": 78.828,
+      "heapMB": 17.14,
+      "conns": 36
+    },
+    {
+      "t": 190,
+      "rssMB": 78.984,
+      "heapMB": 16.777,
+      "conns": 34
+    },
+    {
+      "t": 200,
+      "rssMB": 79.875,
+      "heapMB": 16.813,
+      "conns": 36
+    },
+    {
+      "t": 210,
+      "rssMB": 78.484,
+      "heapMB": 16.338,
+      "conns": 36
+    },
+    {
+      "t": 220,
+      "rssMB": 78.953,
+      "heapMB": 16.447,
+      "conns": 34
+    },
+    {
+      "t": 230,
+      "rssMB": 78.938,
+      "heapMB": 16.425,
+      "conns": 35
+    },
+    {
+      "t": 240,
+      "rssMB": 79.188,
+      "heapMB": 16.391,
+      "conns": 34
+    },
+    {
+      "t": 250,
+      "rssMB": 80.953,
+      "heapMB": 17.041,
+      "conns": 35
+    },
+    {
+      "t": 260,
+      "rssMB": 80.156,
+      "heapMB": 17.202,
+      "conns": 34
+    },
+    {
+      "t": 270,
+      "rssMB": 80.531,
+      "heapMB": 17.679,
+      "conns": 36
+    },
+    {
+      "t": 280,
+      "rssMB": 80.438,
+      "heapMB": 18,
+      "conns": 35
+    },
+    {
+      "t": 290,
+      "rssMB": 80.578,
+      "heapMB": 17.997,
+      "conns": 35
+    },
+    {
+      "t": 300,
+      "rssMB": 80.938,
+      "heapMB": 17.953,
+      "conns": 36
+    },
+    {
+      "t": 310,
+      "rssMB": 81.078,
+      "heapMB": 18.65,
+      "conns": 35
+    },
+    {
+      "t": 320,
+      "rssMB": 82.203,
+      "heapMB": 18.889,
+      "conns": 35
+    },
+    {
+      "t": 330,
+      "rssMB": 81.953,
+      "heapMB": 18.8,
+      "conns": 34
+    },
+    {
+      "t": 340,
+      "rssMB": 82.063,
+      "heapMB": 18.81,
+      "conns": 35
+    },
+    {
+      "t": 350,
+      "rssMB": 82.203,
+      "heapMB": 18.827,
+      "conns": 35
+    },
+    {
+      "t": 360,
+      "rssMB": 82.375,
+      "heapMB": 19.413,
+      "conns": 35
+    },
+    {
+      "t": 370,
+      "rssMB": 81.781,
+      "heapMB": 19.269,
+      "conns": 35
+    },
+    {
+      "t": 380,
+      "rssMB": 82.641,
+      "heapMB": 19.778,
+      "conns": 34
+    },
+    {
+      "t": 390,
+      "rssMB": 82.938,
+      "heapMB": 19.786,
+      "conns": 36
+    },
+    {
+      "t": 400,
+      "rssMB": 83.141,
+      "heapMB": 19.825,
+      "conns": 34
+    },
+    {
+      "t": 410,
+      "rssMB": 83.766,
+      "heapMB": 19.886,
+      "conns": 36
+    },
+    {
+      "t": 420,
+      "rssMB": 83.766,
+      "heapMB": 20.282,
+      "conns": 36
+    },
+    {
+      "t": 430,
+      "rssMB": 84.016,
+      "heapMB": 20.55,
+      "conns": 35
+    },
+    {
+      "t": 440,
+      "rssMB": 83.484,
+      "heapMB": 20.873,
+      "conns": 36
+    },
+    {
+      "t": 450,
+      "rssMB": 84.516,
+      "heapMB": 20.524,
+      "conns": 34
+    },
+    {
+      "t": 460,
+      "rssMB": 84.031,
+      "heapMB": 21.209,
+      "conns": 35
+    },
+    {
+      "t": 470,
+      "rssMB": 86.156,
+      "heapMB": 21.512,
+      "conns": 34
+    },
+    {
+      "t": 480,
+      "rssMB": 85.375,
+      "heapMB": 21.551,
+      "conns": 36
+    },
+    {
+      "t": 490,
+      "rssMB": 84.828,
+      "heapMB": 21.689,
+      "conns": 35
+    },
+    {
+      "t": 500,
+      "rssMB": 86.688,
+      "heapMB": 22.634,
+      "conns": 35
+    },
+    {
+      "t": 510,
+      "rssMB": 86.266,
+      "heapMB": 18.104,
+      "conns": 35
+    },
+    {
+      "t": 520,
+      "rssMB": 86.156,
+      "heapMB": 18.302,
+      "conns": 34
+    },
+    {
+      "t": 530,
+      "rssMB": 86.578,
+      "heapMB": 18.155,
+      "conns": 36
+    },
+    {
+      "t": 540,
+      "rssMB": 86.656,
+      "heapMB": 18.373,
+      "conns": 35
+    },
+    {
+      "t": 550,
+      "rssMB": 86.719,
+      "heapMB": 18.461,
+      "conns": 35
+    },
+    {
+      "t": 560,
+      "rssMB": 86.594,
+      "heapMB": 18.582,
+      "conns": 36
+    },
+    {
+      "t": 570,
+      "rssMB": 86.828,
+      "heapMB": 18.817,
+      "conns": 35
+    },
+    {
+      "t": 580,
+      "rssMB": 86.25,
+      "heapMB": 18.981,
+      "conns": 35
+    },
+    {
+      "t": 590,
+      "rssMB": 86.984,
+      "heapMB": 19.272,
+      "conns": 34
+    },
+    {
+      "t": 600,
+      "rssMB": 87.063,
+      "heapMB": 19.186,
+      "conns": 36
+    }
+  ]
+}

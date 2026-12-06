@@ -1,0 +1,18 @@
+{
+  "environment": {
+    "date": "2026-11-26T00:44:10.980Z",
+    "node": "v26.9.0",
+    "os": "Darwin 27.2.0 (arm64)",
+    "cpu": "Apple M1 Max",
+    "cores": 10,
+    "memGB": 32
+  },
+  "status": "TODO(measure on phones)",
+  "instructions": [
+    "npm start on the laptop; connect every phone to the same Wi-Fi.",
+    "On each phone: Settings (gear) → Network diagnostics → label \"near\", 100 pings → Run test (stand ~1 m from the access point).",
+    "Repeat with label \"far\" (other end of the corridor / another room, 1-2 walls away).",
+    "Optionally repeat both on the other protocol (Settings → protocol toggle).",
+    "Run: npm run bench:network   (or npm run bench) to regenerate this file, the CSV and docs/figures/network-conditions.svg."
+  ]
+}

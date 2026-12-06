@@ -1,0 +1,124 @@
+{
+  "environment": {
+    "date": "2026-11-26T00:44:10.978Z",
+    "node": "v26.9.0",
+    "os": "Darwin 27.2.0 (arm64)",
+    "cpu": "Apple M1 Max",
+    "cores": 10,
+    "memGB": 32
+  },
+  "description": "Encrypted (XSalsa20-Poly1305, TweetNaCl) vs plaintext; Node on the laptop — phones are typically 3-10x slower for CPU-bound parts",
+  "keyDerivationMs": {
+    "n": 5,
+    "avg": 142.353,
+    "min": 140.292,
+    "p50": 141.228,
+    "p95": 147.712,
+    "p99": 147.712,
+    "max": 147.712
+  },
+  "pbkdf2Iterations": 20000,
+  "perMessage": [
+    {
+      "bodyBytes": 16,
+      "encryptUs": 2.81,
+      "decryptUs": 1.83,
+      "jsonPlainBytes": 182,
+      "jsonEncryptedBytes": 259,
+      "lmpPlainBytes": 98,
+      "lmpEncryptedBytes": 140,
+      "jsonOverheadPct": 42.3,
+      "lmpOverheadPct": 42.9
+    },
+    {
+      "bodyBytes": 64,
+      "encryptUs": 3.16,
+      "decryptUs": 2.65,
+      "jsonPlainBytes": 230,
+      "jsonEncryptedBytes": 323,
+      "lmpPlainBytes": 146,
+      "lmpEncryptedBytes": 188,
+      "jsonOverheadPct": 40.4,
+      "lmpOverheadPct": 28.8
+    },
+    {
+      "bodyBytes": 256,
+      "encryptUs": 4.78,
+      "decryptUs": 4.44,
+      "jsonPlainBytes": 422,
+      "jsonEncryptedBytes": 579,
+      "lmpPlainBytes": 339,
+      "lmpEncryptedBytes": 381,
+      "jsonOverheadPct": 37.2,
+      "lmpOverheadPct": 12.4
+    },
+    {
+      "bodyBytes": 1024,
+      "encryptUs": 11.32,
+      "decryptUs": 12.39,
+      "jsonPlainBytes": 1190,
+      "jsonEncryptedBytes": 1603,
+      "lmpPlainBytes": 1107,
+      "lmpEncryptedBytes": 1149,
+      "jsonOverheadPct": 34.7,
+      "lmpOverheadPct": 3.8
+    },
+    {
+      "bodyBytes": 4096,
+      "encryptUs": 41.96,
+      "decryptUs": 54.66,
+      "jsonPlainBytes": 4262,
+      "jsonEncryptedBytes": 5699,
+      "lmpPlainBytes": 4179,
+      "lmpEncryptedBytes": 4221,
+      "jsonOverheadPct": 33.7,
+      "lmpOverheadPct": 1
+    }
+  ],
+  "latency": [
+    {
+      "protocol": "JSON-WS",
+      "encrypted": false,
+      "n": 500,
+      "avg": 0.208,
+      "min": 0.118,
+      "p50": 0.181,
+      "p95": 0.328,
+      "p99": 0.49,
+      "max": 3.876
+    },
+    {
+      "protocol": "JSON-WS",
+      "encrypted": true,
+      "n": 500,
+      "avg": 0.195,
+      "min": 0.13,
+      "p50": 0.169,
+      "p95": 0.288,
+      "p99": 0.673,
+      "max": 1.757
+    },
+    {
+      "protocol": "LMP",
+      "encrypted": false,
+      "n": 500,
+      "avg": 0.171,
+      "min": 0.118,
+      "p50": 0.148,
+      "p95": 0.26,
+      "p99": 0.589,
+      "max": 1.871
+    },
+    {
+      "protocol": "LMP",
+      "encrypted": true,
+      "n": 500,
+      "avg": 0.188,
+      "min": 0.131,
+      "p50": 0.16,
+      "p95": 0.287,
+      "p99": 0.551,
+      "max": 1.721
+    }
+  ]
+}
