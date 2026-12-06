@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <!-- viewport-fit=cover → we handle the notch with safe-area insets;
+         interactive-widget=resizes-content → Android shrinks the layout when the keyboard opens -->
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <meta name="theme-color" content="#0b8a6f" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1513" media="(prefers-color-scheme: dark)" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>CSEN503 Chat</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/icon-192.png" />
+    <link rel="stylesheet" href="app.css" />
+    <!-- TweetNaCl (vendored, no CDN: the demo must work without internet) -->
+    <script src="vendor/nacl-fast.min.js"></script>
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <!-- ============================== LOGIN ============================== -->
+      <section id="view-login" class="view login" hidden>
+        <form id="login-form" class="card login-card" autocomplete="on">
+          <div class="brand">
+            <img src="icons/icon.svg" alt="" width="56" height="56" />
+            <h1>CSEN503 Chat</h1>
+            <p class="muted">Real-time messaging over your local network</p>
+          </div>
+          <label
+            >Username
+            <input
+              id="login-user"
+              name="username"
+              autocomplete="username"
+              autocapitalize="none"
+              spellcheck="false"
+              required
+              minlength="3"
+              maxlength="32"
+              pattern="[A-Za-z0-9_.\-]{3,32}"
+            />
+          </label>
+          <label
+            >Password
+            <input
+              id="login-pass"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              required
+              minlength="4"
+              maxlength="128"
+            />
+          </label>
+          <p id="login-error" class="error" role="alert"></p>
+          <div class="row">
+            <button type="submit" class="btn primary grow" data-mode="login">Log in</button>
+            <button type="submit" class="btn grow" data-mode="register">Register</button>
+          </div>
+          <div class="login-foot">
+            <span id="login-conn" class="pill">connecting…</span>
+            <span class="muted small">Protocol:</span>
+            <span class="seg small" id="login-proto">
+              <button type="button" data-proto="json">JSON-WS</button>
+              <button type="button" data-proto="lmp">LMP</button>
+            </span>
+          </div>
+        </form>
+      </section>
+
+      <!-- ============================== MAIN ============================== -->
+      <section id="view-main" class="view main" hidden>
+        <!-- conversation list -->
+        <div class="pane list-pane">
+          <header class="topbar">
+            <div class="me">
+              <span id="me-avatar" class="avatar sm"></span>
+              <div>
+                <div class="title">Chats</div>
+                <div id="me-name" class="subtitle"></div>
+              </div>
+            </div>
+            <span id="proto-badge" class="badge" title="Application-layer protocol in use"></span>
+            <button id="btn-settings" class="icon-btn" aria-label="Settings">⚙︎</button>
+          </header>
+          <div id="conn-banner" class="banner" hidden></div>
+          <ul id="conv-list" class="conv-list"></ul>
+          <button id="fab-new" class="fab" aria-label="New chat">＋</button>
+        </div>
+
+        <!-- open conversation -->
+        <div class="pane chat-pane" id="chat-pane">
+          <div class="chat-empty" id="chat-empty">
+            <p>Select a chat or start a new one.</p>
+          </div>
+          <header class="topbar chat-head" id="chat-head" hidden>
+            <button id="btn-back" class="icon-btn back" aria-label="Back">‹</button>
+            <span id="chat-avatar" class="avatar sm"></span>
+            <button id="chat-title-btn" class="chat-title">
+              <span id="chat-title" class="title"></span>
+              <span id="chat-sub" class="subtitle"></span>
+            </button>
+            <button id="btn-lock" class="icon-btn" aria-label="Encryption"></button>
+            <button id="btn-info" class="icon-btn" aria-label="Conversation info">ⓘ</button>
+          </header>
+          <div id="chat-banner" class="banner" hidden></div>
+          <form id="enc-bar" class="enc-bar" hidden>
+            <span>🔒 End-to-end encrypted. Enter the shared passphrase:</span>
+            <div class="row">
+              <input
+                id="enc-pass"
+                type="password"
+                autocomplete="off"
+                placeholder="shared passphrase"
+              />
+              <button class="btn primary" type="submit">Unlock</button>
+            </div>
+          </form>
+          <div id="messages" class="messages" aria-live="polite"></div>
+          <div id="typing" class="typing"></div>
+          <form id="composer" class="composer" hidden>
+            <textarea
+              id="composer-input"
+              rows="1"
+              placeholder="Message"
+              enterkeyhint="send"
+              maxlength="4000"
+            ></textarea>
+            <button id="btn-send" class="send" type="submit" aria-label="Send">➤</button>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================== SHEETS ============================== -->
+    <div id="backdrop" class="backdrop" hidden></div>
+
+    <div id="sheet-new" class="sheet" hidden>
+      <header>
+        <h2>New chat</h2>
+        <button class="icon-btn" data-close>✕</button>
+      </header>
+      <div class="seg tabs" id="new-tabs">
+        <button type="button" data-tab="direct" class="on">Direct</button>
+        <button type="button" data-tab="group">Group</button>
+      </div>
+      <div id="new-direct"><ul id="new-users" class="pick-list"></ul></div>
+      <form id="new-group" hidden>
+        <label
+          >Group name
+          <input id="group-name" required maxlength="64" placeholder="e.g. Project team"
+        /></label>
+        <div class="muted small">Members</div>
+        <ul id="group-users" class="pick-list"></ul>
+        <button class="btn primary block" type="submit">Create group</button>
+      </form>
+    </div>
+
+    <div id="sheet-info" class="sheet" hidden>
+      <header>
+        <h2 id="info-title">Conversation</h2>
+        <button class="icon-btn" data-close>✕</button>
+      </header>
+      <div id="info-body"></div>
+    </div>
+
+    <div id="sheet-settings" class="sheet" hidden>
+      <header>
+        <h2>Settings</h2>
+        <button class="icon-btn" data-close>✕</button>
+      </header>
+      <div id="settings-body"></div>
+    </div>
+
+    <div id="sheet-diag" class="sheet" hidden>
+      <header>
+        <h2>Network diagnostics</h2>
+        <button class="icon-btn" data-close>✕</button>
+      </header>
+      <div id="diag-body"></div>
+    </div>
+
+    <div id="toast" class="toast" role="status" hidden></div>
+  </body>
+</html>
